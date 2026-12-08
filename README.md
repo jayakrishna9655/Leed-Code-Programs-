@@ -102,6 +102,7 @@
 99. Unique Email Addresses
 100. Isomorphic Strings
 101. Can Place Flowers
+102. Majority Element
 
 
 
