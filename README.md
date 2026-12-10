@@ -103,6 +103,7 @@
 100. Isomorphic Strings
 101. Can Place Flowers
 102. Majority Element
+103. HashMap equal() and hashcode() method learned
 
 
 
