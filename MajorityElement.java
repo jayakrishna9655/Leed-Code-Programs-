@@ -7,19 +7,32 @@ class SolutionMajorityElement {
     	
     	int temp=0;
     	int sum=0;
-    	HashMap<Integer, Integer> map = new HashMap<Integer, Integer>();
+    	HashMap<Integer, Integer> map1 = new HashMap<Integer, Integer>();
     	for(int i=0;i<nums.length;i++) {
     		
-    		 int count = map.getOrDefault(nums[i], 0) + 1;
+    		 int count = map1.getOrDefault(nums[i], 0) + 1;
     		
-    		map.put(nums[i],count);
-    		if(map.get(nums[i])>temp) {
-    			temp=map.get(nums[i]);
+    		map1.put(nums[i],count);
+    		if(map1.get(nums[i])>temp) {
+    			temp=map1.get(nums[i]);
     			sum=nums[i];
     		}
     		
     	}
-    	System.out.println(map.toString());
+    	System.out.println(map1.toString());
+		
+		
+		HashMap<Integer, String> map =new HashMap<Integer, String>();
+		map.put(101, "Jai");
+		map.put(102, "Ravi");
+		map.put(103, "Kumar");
+		
+		System.out.println(map.get(102));
+		map.put(102, "Krishna");
+		System.out.println(map.get(102));
+		System.out.println(map.containsKey(104));
+		System.out.println(map.toString());
+		
 		return sum;
     }
 }
