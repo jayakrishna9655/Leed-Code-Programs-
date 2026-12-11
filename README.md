@@ -104,6 +104,7 @@
 101. Can Place Flowers
 102. Majority Element
 103. HashMap equal() and hashcode() method learned
+104. Next Greater Element I
 
 
 
