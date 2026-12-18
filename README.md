@@ -105,6 +105,7 @@
 102. Majority Element
 103. HashMap equal() and hashcode() method learned
 104. Next Greater Element I
+105. Longest Consecutive Sequence - change to O(n)
 
 
 
