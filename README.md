@@ -107,6 +107,7 @@
 104. Next Greater Element I
 105. Longest Consecutive Sequence - change to O(n)
 106. Longest Strictly Increasing or Strictly Decreasing Subarray
+107. Maximum Ascending Subarray Sum
 
 
 
